@@ -4,6 +4,7 @@ services:
     image: postgres:16
     user: root
     environment:
+      - TZ=Asia/Baghdad
       - POSTGRES_USER=odoo
       - POSTGRES_PASSWORD=odoo17@2023
       - POSTGRES_DB=postgres
@@ -22,6 +23,7 @@ services:
     tty: true
     command: --
     environment:
+      - TZ=Asia/Baghdad
       - HOST=db
       - USER=odoo
       - PASSWORD=odoo17@2023

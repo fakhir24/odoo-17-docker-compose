@@ -6,3 +6,24 @@
 # then down the docker container ($ docker-compose down) and up it again ($ docker-compose up -d).
 # -----------------------
 # paramiko==2.7.2 # for auto_backup module
+pyOpenSSL==22.1.0
+cryptography==38.0.4
+
+openpyxl
+XlsxWriter
+python-dotenv
+python-barcode
+zeep
+pyzk
+boto3
+firebase-admin
+pypdf
+dropbox
+pyncclient
+nextcloud-api-wrapper
+paramiko
+pycryptodome
+pandas
+sqlparse
+psycopg2-binary
+pgsql
